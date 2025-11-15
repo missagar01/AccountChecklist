@@ -31,7 +31,6 @@ import { Link, useLocation } from "wouter";
 
 const menuItems = [
   { title: "Dashboard", url: "/", icon: LayoutDashboard },
-  { title: "Clients", url: "/clients", icon: Users },
   { title: "Task Manager", url: "/tasks", icon: CheckSquare },
   { title: "Calendar", url: "/calendar", icon: Calendar },
 ];
@@ -62,7 +61,7 @@ export function AppSidebar() {
             <FileText className="h-5 w-5" />
           </div>
           <div>
-            <h2 className="text-sm font-semibold" data-testid="text-app-title">CA Compliance</h2>
+            <h2 className="text-sm font-semibold" data-testid="text-app-title">Account Checklist</h2>
             <p className="text-xs text-muted-foreground">Management System</p>
           </div>
         </div>
